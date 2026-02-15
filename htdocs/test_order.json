@@ -1,0 +1,10 @@
+{
+  "stall_id": 3,
+  "table_number": "5",
+  "items": [
+    {
+      "product_id": 1,
+      "quantity": 2
+    }
+  ]
+}
